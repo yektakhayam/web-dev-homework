@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quick Budget & Expense Logger</title>
+  <style>
+    body { font-family: sans-serif; max-width: 550px; margin: 40px auto; padding: 0 16px; }
+    .balance-box { padding: 16px; background: #f1f2f6; border-radius: 8px; margin-bottom: 16px; text-align: center; }
+    form { display: grid; grid-template-columns: 1fr 100px 110px auto; gap: 8px; margin-bottom: 20px; }
+    ul { list-style: none; padding: 0; }
+    li { display: flex; justify-content: space-between; padding: 8px; border-bottom: 1px solid #eee; }
+    .income { color: #27ae60; font-weight: bold; }
+    .expense { color: #e74c3c; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Budget Tracker</h1>
+  <div class="balance-box">
+    <h2>Balance: <span id="balance-display">$0.00</span></h2>
+  </div>
+
+  <form id="budget-form">
+    <input type="text" id="desc-input" placeholder="Description" required />
+    <input type="number" id="amount-input" placeholder="Amount" step="0.01" required />
+    <select id="type-select">
+      <option value="income">Income</option>
+      <option value="expense">Expense</option>
+    </select>
+    <button type="submit">Add</button>
+  </form>
+
+  <ul id="transaction-list"></ul>
+  <script src="budget.js"></script>
+</body>
+</html>

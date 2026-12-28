@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Commerce Product Catalog</title>
+  <style>
+    body { font-family: sans-serif; background: #f4f4f9; padding: 20px; }
+    .catalog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+    .card { background: white; padding: 16px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    .price { font-size: 1.2rem; font-weight: bold; color: #2c3e50; }
+    .badge { display: inline-block; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; color: white; margin-top: 8px; }
+    .badge-in-stock { background: #27ae60; }
+    .badge-low-stock { background: #f39c12; }
+    .badge-out-of-stock { background: #e74c3c; }
+  </style>
+</head>
+<body>
+  <h1>Product Catalog</h1>
+  <div id="catalog-container" class="catalog-grid"></div>
+  <script src="catalog.js"></script>
+</body>
+</html>
